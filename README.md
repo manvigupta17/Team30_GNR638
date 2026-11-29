@@ -17,7 +17,9 @@ Results are benchmarked against the official [`pytorch-grad-cam`](https://github
 | Image 3 | Cat + Golden Retriever (class 207) | 0.288 | 0.0829 |
 | Image 4 | Cat + Aussie Shepherd (class 232) | 0.078 | 0.0585 |
 
-> Note: Visual outputs are saved in the `output/` folder as comparison images.
+![Grad-CAM pipeline on image 1: original, guided backprop, Grad-CAM overlay, Guided Grad-CAM, raw heatmap](output/image_1_gradcam.png)
+
+> All visual outputs, including side-by-side comparisons with the official library, are in the [`output/`](output/) folder.
 
 ---
 
@@ -206,4 +208,4 @@ A full analysis report is available in [`gradcam_report.pdf`](gradcam_report.pdf
 
 ## License
 
-This project is for educational purposes, implemented as part of a deep learning coursework assignment.
+Educational project, built for the GNR 638 (Deep Learning) course at IIT Bombay.
